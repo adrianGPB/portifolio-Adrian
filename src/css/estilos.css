@@ -244,6 +244,12 @@ ul { list-style: none; }
 .contato-cartao p { color: var(--texto-suave); margin: 16px auto 28px; max-width: 32rem; }
 .contato-cartao .secao-rotulo { margin-bottom: 10px; }
 .contato-botoes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.botao-whatsapp { background: #25d366; color: #ffffff; box-shadow: 0 12px 28px rgba(37, 211, 102, 0.35); }
+.botao-whatsapp:hover { background: #1eb856; }
+.botao-instagram { background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); color: #ffffff; border: 1px solid transparent; box-shadow: 0 12px 28px rgba(214, 41, 118, 0.35); }
+.botao-instagram:hover { filter: brightness(1.08); }
+.botao-github { background: #181717; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.35); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45); }
+.botao-github:hover { background: #24292f; }
 
 .rodape { border-top: 1px solid var(--borda); padding: 38px 0; background: rgba(0, 0, 0, 0.45); }
 .rodape-interno {
