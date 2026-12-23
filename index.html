@@ -1,219 +1,235 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Adrian Gabriel Peres Borges - Estudante de progamação</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Adrian Gabriel Peres Borges, estudante de programação. Projetos em HTML, CSS e JavaScript, incluindo o AG HOST." />
+  <title>Adrian Gabriel Peres Borges — Estudante de Programação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/css/estilos.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gt/devicons/devicon@v2.14.0/devicon.min.css"
-    />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="./src/css/reset.css" />
-    <link rel="stylesheet" href="./src/css/estilos.css" />
-    <link rel="stylesheet" href="./src/css/responsivo.css" />
-  </head>
-
-  <body>
-    <header class="cabecalho">
-      <a href="#">
-        <h1 class="logo">AG</h1>
+  <header class="topo">
+    <div class="container topo-interno">
+      <a class="logo" href="#inicio" aria-label="Adrian Gabriel Peres Borges — início">
+        <span class="logo-marca" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo-texto">Adrian<strong>GPB</strong></span>
       </a>
 
-      <nav class="menu">
-        <ul>
-          <li>
-            <a href="#projetos">Meus projetos</a>
-          </li>
-        </ul>
+      <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#projetos">Projetos</a>
+        <a class="menu-cta" href="#contato">Contato</a>
       </nav>
-    </header>
-    <section class="home">
-      <div class="informacoes">
-        <h1>Olá! Sou Adrian Gabriel Peres Borges</h1>
-        <p>um estudante de progamação em formação apaixonado por tecnologia.</p>
-        <p>
-          Estou sempre me desafiando com novos projetos e buscando feedback na
-          comunidade de progamação, além de compartilhar meus conhecimentos. 📚
-        </p>
-        <p>Ah, também sou fã de jogos, filmes, seríes e anímes. ❤️</p>
-        <ul class="redes-sociais">
-          <li>
-            <a
-              href="https://www.linkedin.com/in/adrian-gabriel-peres-borges-7640b8218/"
-              title="Ir para o LinkedIn"
-              target="_blank"
-            >
-              <i class="fab fa-linkedin-in linkedin"></i>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-grade">
+        <div class="hero-texto revelar">
+          <p class="selo"><i class="fa-solid fa-code" aria-hidden="true"></i> Portfólio de programação</p>
+          <h1>Adrian Gabriel<br />Peres Borges</h1>
+          <p class="hero-cargo"><span id="digitando">Estudante de Programação</span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="hero-descricao">
+            Um estudante de programação em formação, apaixonado por tecnologia.
+            Estou sempre me desafiando com novos projetos e buscando feedback na
+            comunidade de programação, além de compartilhar meus conhecimentos. 📚
+          </p>
+          <div class="hero-botoes">
+            <a class="botao botao-primario" href="#projetos">Ver projetos <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+            <a class="botao botao-secundario" href="https://github.com/AdrianGPB" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Meu GitHub
             </a>
-          </li>
-          <li>
-            <a
-              href="https://wa.me/5566996424160"
-              title="Inviar Mensagem para WhatsApp"
-              target="_blank"
-            >
-              <i class="fab fa-whatsapp whatsapp"></i>
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://github.com/adrianGPB"
-              title="Ir para GiHub"
-              target="_blank"
-            >
-              <i class="fab fa-github github"></i>
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://www.instagram.com/adrian.borges.923519"
-              title="Ir para o Instagram"
-              target="_blank"
-            >
-              <i class="fab fa-instagram instagram"></i>
-            </a>
-          </li>
+          </div>
+          <ul class="hero-numeros">
+            <li><strong>2</strong><span>projetos públicos</span></li>
+            <li><strong>5</strong><span>tecnologias</span></li>
+            <li><strong>2024</strong><span>no GitHub desde</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-foto revelar">
+          <div class="foto-moldura">
+            <img src="./src/imagens/foto-perfil.jpg" alt="Foto de Adrian Gabriel Peres Borges" />
+          </div>
+          <div class="foto-cartao foto-cartao-1" aria-hidden="true">
+            <i class="fa-brands fa-html5"></i> HTML · CSS · JavaScript
+          </div>
+          <div class="foto-cartao foto-cartao-2" aria-hidden="true">
+            <i class="fa-brands fa-github"></i> github.com/AdrianGPB
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="sobre">
+      <div class="container">
+        <div class="secao-cabecalho revelar">
+          <p class="secao-rotulo">Sobre mim</p>
+          <h2>Aprendendo, construindo e evoluindo</h2>
+        </div>
+        <div class="sobre-grade">
+          <article class="cartao revelar">
+            <span class="cartao-icone"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+            <h3>Estudante de programação</h3>
+            <p>
+              Estou em formação na área de programação, praticando com projetos
+              reais e publicando o que construo no GitHub para acompanhar minha
+              evolução de perto.
+            </p>
+          </article>
+          <article class="cartao revelar">
+            <span class="cartao-icone"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span>
+            <h3>Comunidade e feedback</h3>
+            <p>
+              Gosto de me desafiar com novos projetos, buscar feedback na
+              comunidade de programação e compartilhar os conhecimentos que
+              vou adquirindo pelo caminho.
+            </p>
+          </article>
+          <article class="cartao revelar">
+            <span class="cartao-icone"><i class="fa-solid fa-gamepad" aria-hidden="true"></i></span>
+            <h3>Além do código</h3>
+            <p>
+              Ah, também sou fã de jogos, filmes, séries e animes. ❤️
+              É daí que vem boa parte da inspiração para os projetos que
+              eu quero construir.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-alt" id="tecnologias">
+      <div class="container">
+        <div class="secao-cabecalho revelar">
+          <p class="secao-rotulo">Tecnologias</p>
+          <h2>O que eu uso nos meus projetos</h2>
+        </div>
+        <ul class="tech-grade">
+          <li class="tech revelar"><i class="fa-brands fa-html5" aria-hidden="true"></i><strong>HTML</strong><span>Estrutura das páginas</span></li>
+          <li class="tech revelar"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i><strong>CSS</strong><span>Estilo e responsivo</span></li>
+          <li class="tech revelar"><i class="fa-brands fa-js" aria-hidden="true"></i><strong>JavaScript</strong><span>Interatividade</span></li>
+          <li class="tech revelar"><i class="fa-brands fa-git-alt" aria-hidden="true"></i><strong>Git</strong><span>Versionamento</span></li>
+          <li class="tech revelar"><i class="fa-brands fa-github" aria-hidden="true"></i><strong>GitHub</strong><span>Código e publicação</span></li>
         </ul>
       </div>
+    </section>
 
-      <div class="container-foto">
-        <div class="foto sombra-interna">
-          <img
-            src="./src/imagens/foto-perfil.jpg"
-            alt="foto do portifolio do Adrian"
-          />
+    <section class="secao" id="projetos">
+      <div class="container">
+        <div class="secao-cabecalho revelar">
+          <p class="secao-rotulo">Projetos</p>
+          <h2>Projetos públicos no GitHub</h2>
+        </div>
+
+        <div class="projetos-grade">
+          <article class="projeto revelar">
+            <div class="projeto-imagem">
+              <img src="./src/imagens/AG-HOST.png" alt="Imagem do projeto AG HOST" loading="lazy" />
+              <span class="projeto-selo">Em destaque</span>
+            </div>
+            <div class="projeto-corpo">
+              <h3>AG HOST</h3>
+              <p>
+                Página profissional de uma empresa de hospedagem de sites, com
+                planos e preços, busca de domínio, perguntas frequentes e
+                formulário de contato. Visual novo, semântico e responsivo.
+              </p>
+              <ul class="tags" aria-label="Tecnologias do AG HOST">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <div class="projeto-links">
+                <a class="botao botao-primario botao-pequeno" href="https://adriangpb.github.io/AG_HOST/" target="_blank" rel="noopener noreferrer">
+                  Ver site <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a class="botao botao-secundario botao-pequeno" href="https://github.com/AdrianGPB/AG_HOST" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Código
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto revelar">
+            <div class="projeto-imagem projeto-imagem-codigo" aria-hidden="true">
+              <span class="projeto-codigo">&lt;AdrianGPB /&gt;</span>
+            </div>
+            <div class="projeto-corpo">
+              <h3>Portfólio Pessoal</h3>
+              <p>
+                Este site: meu portfólio de programação, com apresentação,
+                tecnologias e projetos. Feito com HTML semântico, CSS
+                responsivo e JavaScript para menu, animação e navegação.
+              </p>
+              <ul class="tags" aria-label="Tecnologias do portfólio">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="projeto-links">
+                <a class="botao botao-primario botao-pequeno" href="https://adriangpb.github.io/portifolio-Adrian/" target="_blank" rel="noopener noreferrer">
+                  Ver site <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a class="botao botao-secundario botao-pequeno" href="https://github.com/AdrianGPB/portifolio-Adrian" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Código
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
-    <section class="projetos" id="projetos">
-      <h2 class="titulo">Meus projetos</h2>
-      <div class="container-projetos">
-        <div class="projeto ativo">
-          <a href="https://adriangpb.github.io/AG_HOST/" target="_blank">
-            <img src=".//src/imagens/AG-HOST.png" alt="Projeto imagem" />
-            <h3>Projeto 1</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
 
-        <div class="projeto ativo">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 2</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="projeto ativo">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 3</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="projeto ativo">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 4</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="projeto">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 5</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="projeto">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 6</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="projeto">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 7</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="projeto">
-          <a href="#" target="_blank">
-            <img
-              src="https://via.placeholder.com/515x700"
-              alt="Projeto imagem"
-            />
-            <h3>Projeto 8</h3>
-            <div class="informacoes-projeto">
-              <p>Projeto feito usando HTML, CSS e JavaScript</p>
-              <p>🔗 Ver no GitHub Pages</p>
-            </div>
+    <section class="secao secao-alt" id="contato">
+      <div class="container">
+        <div class="contato-cartao revelar">
+          <p class="secao-rotulo">Contato</p>
+          <h2>Vamos conversar?</h2>
+          <p>
+            Meus projetos e meu código estão no GitHub. Passa lá para ver o que
+            estou construindo e acompanhar minha evolução.
+          </p>
+          <a class="botao botao-primario" href="https://github.com/AdrianGPB" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i> github.com/AdrianGPB
           </a>
         </div>
       </div>
-
-      <button class="btn-mostrar-projetos">Mostra mais</button>
     </section>
+  </main>
 
-    <script src="./src/js/index.js"></script>
-  </body>
+  <footer class="rodape">
+    <div class="container rodape-interno">
+      <a class="logo" href="#inicio" aria-label="Voltar ao início">
+        <span class="logo-marca" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo-texto">Adrian<strong>GPB</strong></span>
+      </a>
+      <nav class="rodape-links" aria-label="Links do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#projetos">Projetos</a>
+        <a href="https://github.com/AdrianGPB" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <p>Adrian Gabriel Peres Borges © <span id="ano">2026</span> — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a class="voltar-topo" href="#inicio" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <script src="./src/js/index.js"></script>
+</body>
 </html>
