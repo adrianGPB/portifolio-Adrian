@@ -244,6 +244,7 @@ ul { list-style: none; }
 .contato-cartao p { color: var(--texto-suave); margin: 16px auto 28px; max-width: 32rem; }
 .contato-cartao .secao-rotulo { margin-bottom: 10px; }
 .contato-botoes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.contato-botoes .botao { max-width: 100%; justify-content: center; text-align: center; overflow-wrap: anywhere; }
 .botao-whatsapp { background: #25d366; color: #ffffff; box-shadow: 0 12px 28px rgba(37, 211, 102, 0.35); }
 .botao-whatsapp:hover { background: #1eb856; }
 .botao-instagram { background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); color: #ffffff; border: 1px solid transparent; box-shadow: 0 12px 28px rgba(214, 41, 118, 0.35); }
@@ -308,4 +309,7 @@ ul { list-style: none; }
   .hero-numeros { gap: 26px; }
   .secao { padding: 68px 0; }
   .rodape-interno { justify-content: center; text-align: center; }
+  .contato-cartao { padding: 40px 20px; }
+  .contato-botoes { flex-direction: column; align-items: center; }
+  .contato-botoes .botao { width: min(100%, 340px); padding: 14px 18px; font-size: 1rem; }
 }
