@@ -243,6 +243,7 @@ ul { list-style: none; }
 }
 .contato-cartao p { color: var(--texto-suave); margin: 16px auto 28px; max-width: 32rem; }
 .contato-cartao .secao-rotulo { margin-bottom: 10px; }
+.contato-botoes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 
 .rodape { border-top: 1px solid var(--borda); padding: 38px 0; background: rgba(0, 0, 0, 0.45); }
 .rodape-interno {
